@@ -1,23 +1,51 @@
-## Hi, I'm Ayoub
+<div align="center">
 
-I live in Paris and I'm learning to become an AI engineer. I also run my own perfume brand, Parfumier Royal.
+# Hi, I'm Ayoub 👋
 
-Right now I'm learning Python, Ruby and SQL, and how to build apps with LLMs (RAG and AI agents).
+**Future AI engineer in Paris · Founder of Parfumier Royal**
 
-### Projects
+I build AI that runs where people live: private, offline, and useful every day.
 
-**Marvis — The Offline Mind** · an offline RAG voice assistant for smart glasses
-Runs entirely on a Mac: local LLM (Qwen via Ollama), Whisper speech recognition, a natural voice, and a
-multi-hundred-GB offline library (Wikipedia, Stack Exchange, textbooks, arXiv maths & physics, OEIS, CODATA)
-searched in milliseconds. It manages its own memory, tests itself with real voice recordings and thinks on its own while idle.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayoub%20Serroukh-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-serroukh/)
+[![Website](https://img.shields.io/badge/parfumieroyal.com-shop-C9A227?logo=googlechrome&logoColor=white)](https://www.parfumieroyal.com)
+
+</div>
+
+---
+
+### 🚀 Projects
+
+#### 🧠 Marvis — The Offline Mind
+An offline **RAG voice assistant for smart glasses**. It hears you, thinks with a local LLM, answers with a natural voice
+and searches a multi-hundred-GB offline library (Wikipedia, Stack Exchange, textbooks, arXiv maths & physics) in milliseconds.
+Manages its own memory, tests itself with real voice recordings, and comes up with its own ideas while idle.
+
 `Python` `RAG` `Ollama` `Whisper` `SQLite FTS5` `Three.js`
 
-**Parfumier Royal** · the website and online shop of my perfume brand — [parfumieroyal.com](https://www.parfumieroyal.com)
-Three languages (FR / EN / AR), checkout, order emails, an AI chat assistant and an admin area with an AI copilot.
-`React` `TypeScript` `Firebase` `Vercel`
+#### 👑 Parfumier Royal — [parfumieroyal.com](https://www.parfumieroyal.com)
+The online shop of my own perfume brand: French / English / Arabic, checkout, order emails,
+an AI chat assistant that recommends a perfume, and an admin area with an AI copilot.
 
-*Both codebases are private; demos and details on request.*
+`React` `TypeScript` `Firebase` `Vercel` `NVIDIA AI`
 
-### Contact
+<sub>Both codebases are private — demos and details on request.</sub>
 
-[LinkedIn](https://www.linkedin.com/in/ayoub-serroukh/) · [parfumieroyal.com](https://www.parfumieroyal.com)
+---
+
+### 🛠️ What I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![SQL](https://img.shields.io/badge/SQL-003B57?logo=sqlite&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=anthropic&logoColor=white)
+
+### 📚 Learning now
+LLM apps with **RAG and AI agents** · Python · SQL · Ruby
+
+### 🌍 Languages
+English · French · Arabic (Darija) · Mandarin (HSK 3)
