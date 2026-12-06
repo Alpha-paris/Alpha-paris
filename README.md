@@ -16,7 +16,7 @@ I build AI that runs where people live: private, offline, and useful every day.
 ### 🚀 Projects
 
 #### 🧠 Marvis — The Offline Mind
-An offline **RAG voice assistant for smart glasses**. It hears you, thinks with a local LLM, answers with a natural voice
+An offline **RAG voice assistant** that runs entirely on a Mac. It hears you, thinks with a local LLM, answers with a natural voice
 and searches a multi-hundred-GB offline library (Wikipedia, Stack Exchange, textbooks, arXiv maths & physics) in milliseconds.
 Manages its own memory, tests itself with real voice recordings, and comes up with its own ideas while idle.
 
